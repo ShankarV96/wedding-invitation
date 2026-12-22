@@ -1,7 +1,7 @@
 // Replace this with your wedding date and time.
 // Use the local time zone where the ceremony will take place.
 // Format: YYYY-MM-DDTHH:MM:SS+05:30 for India.
-const weddingDate = new Date("2027-02-1T10:00:00+05:30");
+const weddingDate = new Date("2027-02-11T10:00:00+05:30");
 
 const envelopeScreen = document.getElementById("envelopeScreen");
 const invitation = document.getElementById("invitation");
